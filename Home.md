@@ -1,11 +1,11 @@
 Welcome to the post-site wiki!
 
-The site manages Posts.
+The site manages Posts.<br>
 
-Using:
--server: PHP, mySQL
--clinte: html,js
+Using:<br>
+-server: PHP, mySQL<br>
+-clinte: html,js<br>
 
 
-link to PostSite
+link to PostSite<br>
 [Click Here](http://postsite.net16.net/post-site/index.php)
