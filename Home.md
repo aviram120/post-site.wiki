@@ -1,5 +1,5 @@
-Welcome to the post-site wiki!
-The site manages Posts.<br><br>
+Welcome to the post-site wiki!<br>
+The site manages Posts.<br><br><br>
 
 Using:<br>
 -server: PHP, mySQL<br>
