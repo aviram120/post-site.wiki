@@ -8,3 +8,7 @@ Using:<br>
 <br>
 link to PostSite<br>
 [Click Here](http://postsite.net16.net/post-site/index.php)
+
+Admin user:
+username:'Admin'
+password:'Admin'
