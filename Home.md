@@ -9,6 +9,6 @@ Using:<br>
 link to PostSite<br>
 [Click Here](http://postsite.net16.net/post-site/index.php)
 
-Admin user:
-username:'Admin'
+Admin user:<br>
+username:'Admin'<br>
 password:'Admin'
